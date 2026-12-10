@@ -3,6 +3,7 @@ import SwiftUI
 struct LibraryView: View {
     @ObservedObject var viewModel: LibraryViewModel
     @Binding var selectedScore: Score?
+    @ObservedObject var midiInput: MIDIInputManager
     @State private var isImporting = false
 
     var body: some View {
@@ -24,6 +25,8 @@ struct LibraryView: View {
                     .tag(score)
                 }
             }
+
+            KeyboardStatusView(midiInput: midiInput)
         }
         .listStyle(.insetGrouped)
         .searchable(text: $viewModel.searchText, prompt: "搜索曲目或作曲家")
@@ -63,7 +66,11 @@ struct LibraryView: View {
 
 #Preview {
     NavigationSplitView {
-        LibraryView(viewModel: LibraryViewModel(), selectedScore: .constant(nil))
+        LibraryView(
+            viewModel: LibraryViewModel(),
+            selectedScore: .constant(nil),
+            midiInput: MIDIInputManager()
+        )
     } detail: {
         Text("选择曲目")
     }

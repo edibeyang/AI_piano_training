@@ -14,24 +14,31 @@
 		0DE3C58FC34EE33208FF75C2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C29BC0631FB0096130828C3 /* ContentView.swift */; };
 		233080934642B73A2CC0DE98 /* ScoreStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 310079243B2E9AA49CE4DBC1 /* ScoreStore.swift */; };
 		28FF0DE0F8F9D14A57CA464C /* c_major_scale.musicxml in Resources */ = {isa = PBXBuildFile; fileRef = CF3F70478CCCF195D6CBAC2D /* c_major_scale.musicxml */; };
+		2BB41991727E424CC5E4C0E1 /* MIDINote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16855BACFF60F7C41EDEBA4D /* MIDINote.swift */; };
 		2DD6CC111EDD0C78D5A9A28B /* YourIdo20260518.mid in Resources */ = {isa = PBXBuildFile; fileRef = FC95E68AC274A02AF53794D2 /* YourIdo20260518.mid */; };
 		3D26382A18409A53AE7DAAAF /* YourIdo20260513.xml in Resources */ = {isa = PBXBuildFile; fileRef = B6FE61F6646AED6875DAB2EB /* YourIdo20260513.xml */; };
 		486B55A70407CA488DC3EE2E /* LibraryViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C633EAFC189F0AEBF1010C53 /* LibraryViewModelTests.swift */; };
 		5862BD23BEC0421BFA022DC5 /* opensheetmusicdisplay.min.js in Resources */ = {isa = PBXBuildFile; fileRef = FA64F37FF9F1F91568D6C638 /* opensheetmusicdisplay.min.js */; };
+		5924B517A3E792E6B5748AF6 /* MIDINoteParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED541FCA8CBC03F358BF595B /* MIDINoteParserTests.swift */; };
 		66CB30FC869E7AABDD63D5AF /* ScorePanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20112235AFD2550D04552541 /* ScorePanelView.swift */; };
 		6831FF3F99CC4A37C24F242A /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B02F0FB3771AAB64B3C172 /* LibraryView.swift */; };
+		6B6F572DAD90315D917F34FB /* KeyboardStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 544D3D313F7159DBF450C09E /* KeyboardStatusView.swift */; };
 		6FB5EE32A9A195DF9D79B1F1 /* YourIdo20260513.mxl in Resources */ = {isa = PBXBuildFile; fileRef = 8F1C8C9C69EF741B49C7F3F3 /* YourIdo20260513.mxl */; };
 		71C91317E312E77A6FBD3C38 /* Score.swift in Sources */ = {isa = PBXBuildFile; fileRef = E129C0429A58FB08C14ECDAC /* Score.swift */; };
+		78FB22C49BCC7250B32B1DDD /* BluetoothMIDIPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0ACCE121F9E94C136230EF4 /* BluetoothMIDIPicker.swift */; };
 		7C11B71D32D5B80268D86EC3 /* ScoreWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB02175F156ADCB5CD57EFA /* ScoreWebView.swift */; };
 		820809D9365B6F4CCD2DB182 /* MusicXMLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92D4A4C09C775AADFD89F61B /* MusicXMLParser.swift */; };
 		828E319E78374B7A70D96FB4 /* FilterBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06DCD12818A5908CBA84116A /* FilterBarView.swift */; };
 		834CFD61A9451B04466F7E03 /* ScoreRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1AAA0D7BA1941D7982FA16B /* ScoreRenderer.swift */; };
 		87F6B13CD022CEFC9C0D6D5E /* AIPianoTrainingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B6E4058F40F1AC6CDA1573C /* AIPianoTrainingApp.swift */; };
+		A24F00AD80626B365ABE4C24 /* MIDIInputManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7B6A16229F968C64676187 /* MIDIInputManager.swift */; };
 		A3E5DBDEAF21786223D1E42D /* ScoreCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FDEF88BF9020CE9FFAF52B6 /* ScoreCardView.swift */; };
 		B2A5A7FFCBE22445DD367684 /* LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003F44F134EE96BE02DCA3E1 /* LibraryViewModel.swift */; };
 		B5CD48C8CEF437C06A73183B /* MIDIPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CCD0361136B1EDE5B0EFC44 /* MIDIPlayer.swift */; };
+		BAFC0795A7A2D9C8D232B021 /* LiveKeyTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B33FF4505BB1C653B81ADFC6 /* LiveKeyTrackerTests.swift */; };
 		CD22D060D4C5935649AE02A5 /* ScoreStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5206D884AF297AED744695C6 /* ScoreStoreTests.swift */; };
 		E28DDE8D130F14CF341524F7 /* MIDIPlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612A2080ADDAFDA5F3DF6C6 /* MIDIPlayerTests.swift */; };
+		EB6DCD46759866FE25BFB2D9 /* MIDIInputManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A456E0E6C9D03095430E876 /* MIDIInputManagerTests.swift */; };
 		F78AFFF2B1E278DBD573AFE3 /* ScoreImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7477B8A2994C2511F76A70D1 /* ScoreImporter.swift */; };
 /* End PBXBuildFile section */
 
@@ -51,12 +58,15 @@
 		06DCD12818A5908CBA84116A /* FilterBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterBarView.swift; sourceTree = "<group>"; };
 		0C29BC0631FB0096130828C3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		0CCD0361136B1EDE5B0EFC44 /* MIDIPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIPlayer.swift; sourceTree = "<group>"; };
+		16855BACFF60F7C41EDEBA4D /* MIDINote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDINote.swift; sourceTree = "<group>"; };
 		20112235AFD2550D04552541 /* ScorePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScorePanelView.swift; sourceTree = "<group>"; };
 		295D7984D67F0D00BA5CE3C7 /* ScoreRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreRendererTests.swift; sourceTree = "<group>"; };
 		2FDEF88BF9020CE9FFAF52B6 /* ScoreCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreCardView.swift; sourceTree = "<group>"; };
 		310079243B2E9AA49CE4DBC1 /* ScoreStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreStore.swift; sourceTree = "<group>"; };
+		3A456E0E6C9D03095430E876 /* MIDIInputManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIInputManagerTests.swift; sourceTree = "<group>"; };
 		3B6E4058F40F1AC6CDA1573C /* AIPianoTrainingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIPianoTrainingApp.swift; sourceTree = "<group>"; };
 		5206D884AF297AED744695C6 /* ScoreStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreStoreTests.swift; sourceTree = "<group>"; };
+		544D3D313F7159DBF450C09E /* KeyboardStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardStatusView.swift; sourceTree = "<group>"; };
 		59931F39AB5E3A779F90917C /* AIPianoTraining.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIPianoTraining.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		59EDE648A2BDDC7D2FC83960 /* ScoreImporterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreImporterTests.swift; sourceTree = "<group>"; };
 		7477B8A2994C2511F76A70D1 /* ScoreImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreImporter.swift; sourceTree = "<group>"; };
@@ -64,12 +74,16 @@
 		8F1C8C9C69EF741B49C7F3F3 /* YourIdo20260513.mxl */ = {isa = PBXFileReference; path = YourIdo20260513.mxl; sourceTree = "<group>"; };
 		92D4A4C09C775AADFD89F61B /* MusicXMLParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicXMLParser.swift; sourceTree = "<group>"; };
 		9578FE3FDA0BC7BAAE5340AE /* YourIdo20260511.musicxml */ = {isa = PBXFileReference; path = YourIdo20260511.musicxml; sourceTree = "<group>"; };
+		B0ACCE121F9E94C136230EF4 /* BluetoothMIDIPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothMIDIPicker.swift; sourceTree = "<group>"; };
 		B1AAA0D7BA1941D7982FA16B /* ScoreRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreRenderer.swift; sourceTree = "<group>"; };
+		B33FF4505BB1C653B81ADFC6 /* LiveKeyTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveKeyTrackerTests.swift; sourceTree = "<group>"; };
 		B6FE61F6646AED6875DAB2EB /* YourIdo20260513.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = YourIdo20260513.xml; sourceTree = "<group>"; };
+		BC7B6A16229F968C64676187 /* MIDIInputManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIInputManager.swift; sourceTree = "<group>"; };
 		C1D55B241B9F20865D737230 /* MusicXMLParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicXMLParserTests.swift; sourceTree = "<group>"; };
 		C633EAFC189F0AEBF1010C53 /* LibraryViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViewModelTests.swift; sourceTree = "<group>"; };
 		CF3F70478CCCF195D6CBAC2D /* c_major_scale.musicxml */ = {isa = PBXFileReference; path = c_major_scale.musicxml; sourceTree = "<group>"; };
 		E129C0429A58FB08C14ECDAC /* Score.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Score.swift; sourceTree = "<group>"; };
+		ED541FCA8CBC03F358BF595B /* MIDINoteParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDINoteParserTests.swift; sourceTree = "<group>"; };
 		F5B02F0FB3771AAB64B3C172 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
 		FA64F37FF9F1F91568D6C638 /* opensheetmusicdisplay.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = opensheetmusicdisplay.min.js; sourceTree = "<group>"; };
 		FAB02175F156ADCB5CD57EFA /* ScoreWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreWebView.swift; sourceTree = "<group>"; };
@@ -81,6 +95,7 @@
 			isa = PBXGroup;
 			children = (
 				0C29BC0631FB0096130828C3 /* ContentView.swift */,
+				32902A36B223B7E7804FA96D /* Keyboard */,
 				2FAFC7EB0FC3A8A298D48A8F /* Library */,
 				2EC1A35379EE2B4471EEE743 /* Score */,
 			);
@@ -123,6 +138,14 @@
 			path = Library;
 			sourceTree = "<group>";
 		};
+		32902A36B223B7E7804FA96D /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				544D3D313F7159DBF450C09E /* KeyboardStatusView.swift */,
+			);
+			path = Keyboard;
+			sourceTree = "<group>";
+		};
 		575AC43DA65D01A329ECDCF5 /* Library */ = {
 			isa = PBXGroup;
 			children = (
@@ -139,6 +162,9 @@
 			isa = PBXGroup;
 			children = (
 				C633EAFC189F0AEBF1010C53 /* LibraryViewModelTests.swift */,
+				B33FF4505BB1C653B81ADFC6 /* LiveKeyTrackerTests.swift */,
+				3A456E0E6C9D03095430E876 /* MIDIInputManagerTests.swift */,
+				ED541FCA8CBC03F358BF595B /* MIDINoteParserTests.swift */,
 				7612A2080ADDAFDA5F3DF6C6 /* MIDIPlayerTests.swift */,
 				C1D55B241B9F20865D737230 /* MusicXMLParserTests.swift */,
 				59EDE648A2BDDC7D2FC83960 /* ScoreImporterTests.swift */,
@@ -193,6 +219,9 @@
 		C2A274B3F477FDE73F92CDE6 /* MIDI */ = {
 			isa = PBXGroup;
 			children = (
+				B0ACCE121F9E94C136230EF4 /* BluetoothMIDIPicker.swift */,
+				BC7B6A16229F968C64676187 /* MIDIInputManager.swift */,
+				16855BACFF60F7C41EDEBA4D /* MIDINote.swift */,
 				0CCD0361136B1EDE5B0EFC44 /* MIDIPlayer.swift */,
 			);
 			path = MIDI;
@@ -315,10 +344,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				87F6B13CD022CEFC9C0D6D5E /* AIPianoTrainingApp.swift in Sources */,
+				78FB22C49BCC7250B32B1DDD /* BluetoothMIDIPicker.swift in Sources */,
 				0DE3C58FC34EE33208FF75C2 /* ContentView.swift in Sources */,
 				828E319E78374B7A70D96FB4 /* FilterBarView.swift in Sources */,
+				6B6F572DAD90315D917F34FB /* KeyboardStatusView.swift in Sources */,
 				6831FF3F99CC4A37C24F242A /* LibraryView.swift in Sources */,
 				B2A5A7FFCBE22445DD367684 /* LibraryViewModel.swift in Sources */,
+				A24F00AD80626B365ABE4C24 /* MIDIInputManager.swift in Sources */,
+				2BB41991727E424CC5E4C0E1 /* MIDINote.swift in Sources */,
 				B5CD48C8CEF437C06A73183B /* MIDIPlayer.swift in Sources */,
 				820809D9365B6F4CCD2DB182 /* MusicXMLParser.swift in Sources */,
 				71C91317E312E77A6FBD3C38 /* Score.swift in Sources */,
@@ -336,6 +369,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				486B55A70407CA488DC3EE2E /* LibraryViewModelTests.swift in Sources */,
+				BAFC0795A7A2D9C8D232B021 /* LiveKeyTrackerTests.swift in Sources */,
+				EB6DCD46759866FE25BFB2D9 /* MIDIInputManagerTests.swift in Sources */,
+				5924B517A3E792E6B5748AF6 /* MIDINoteParserTests.swift in Sources */,
 				E28DDE8D130F14CF341524F7 /* MIDIPlayerTests.swift in Sources */,
 				001FBC39E9EFB760F004DBC1 /* MusicXMLParserTests.swift in Sources */,
 				067B18E1A65BBABF7C1ED52B /* ScoreImporterTests.swift in Sources */,

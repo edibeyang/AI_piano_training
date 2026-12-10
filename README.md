@@ -230,6 +230,19 @@ uvicorn main:app --reload
 
 ---
 
+## 蓝牙 MIDI 连接（Phase 2）
+
+App 通过蓝牙 MIDI 连接电钢琴（如 Casio PX-S1100）：
+
+1. 把 WU-BT10 蓝牙适配器插在琴身后的 USB-A 口上，琴开机（PX-S1100 本身无内置蓝牙）。
+2. iPad 打开蓝牙，在 App 曲库侧栏底部点“连接键盘”，在系统列表里选择你的琴。
+3. 连上后侧栏显示“已连接：设备名”，弹琴时实时显示按下的键（音名 + 力度），松开即消失。
+
+技术上用 CoreMIDI 监听输入源 + 系统蓝牙 MIDI 选择器（`CABTMIDICentralViewController`），
+不直接扫蓝牙。详见 `docs/2026-12-09.md`。
+
+---
+
 ## License
 
 MIT

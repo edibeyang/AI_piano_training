@@ -1,0 +1,49 @@
+name: AIPianoTraining
+options:
+  bundleIdPrefix: com.edibeyang
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    TARGETED_DEVICE_FAMILY: "2"        # iPad only
+    SWIFT_VERSION: "6.0"
+    ENABLE_TESTABILITY: YES
+
+targets:
+  AIPianoTraining:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AIPianoTraining
+    resources:
+      - path: AIPianoTraining/Resources/Web
+      - path: AIPianoTraining/Resources/Scores
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.edibeyang.aipianotraining
+        TARGETED_DEVICE_FAMILY: "2"
+        GENERATE_INFOPLIST_FILE: YES
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 0.1.0
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "用于实时采集钢琴声音进行音高检测"
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "用于连接蓝牙 MIDI 设备（电钢琴）"
+
+  AIPianoTrainingTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AIPianoTrainingTests
+    dependencies:
+      - target: AIPianoTraining
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.edibeyang.aipianotraining.tests
+        GENERATE_INFOPLIST_FILE: YES

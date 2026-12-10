@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001FBC39E9EFB760F004DBC1 /* MusicXMLParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D55B241B9F20865D737230 /* MusicXMLParserTests.swift */; };
+		067B18E1A65BBABF7C1ED52B /* ScoreImporterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59EDE648A2BDDC7D2FC83960 /* ScoreImporterTests.swift */; };
+		0798A46B9BFB74BDA500A353 /* ScoreRendererTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295D7984D67F0D00BA5CE3C7 /* ScoreRendererTests.swift */; };
+		0A9CE82E76B5F34BD27F2ADA /* YourIdo20260511.musicxml in Resources */ = {isa = PBXBuildFile; fileRef = 9578FE3FDA0BC7BAAE5340AE /* YourIdo20260511.musicxml */; };
+		0DE3C58FC34EE33208FF75C2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C29BC0631FB0096130828C3 /* ContentView.swift */; };
+		233080934642B73A2CC0DE98 /* ScoreStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 310079243B2E9AA49CE4DBC1 /* ScoreStore.swift */; };
+		28FF0DE0F8F9D14A57CA464C /* c_major_scale.musicxml in Resources */ = {isa = PBXBuildFile; fileRef = CF3F70478CCCF195D6CBAC2D /* c_major_scale.musicxml */; };
+		2DD6CC111EDD0C78D5A9A28B /* YourIdo20260518.mid in Resources */ = {isa = PBXBuildFile; fileRef = FC95E68AC274A02AF53794D2 /* YourIdo20260518.mid */; };
+		3D26382A18409A53AE7DAAAF /* YourIdo20260513.xml in Resources */ = {isa = PBXBuildFile; fileRef = B6FE61F6646AED6875DAB2EB /* YourIdo20260513.xml */; };
+		486B55A70407CA488DC3EE2E /* LibraryViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C633EAFC189F0AEBF1010C53 /* LibraryViewModelTests.swift */; };
+		5862BD23BEC0421BFA022DC5 /* opensheetmusicdisplay.min.js in Resources */ = {isa = PBXBuildFile; fileRef = FA64F37FF9F1F91568D6C638 /* opensheetmusicdisplay.min.js */; };
+		66CB30FC869E7AABDD63D5AF /* ScorePanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20112235AFD2550D04552541 /* ScorePanelView.swift */; };
+		6831FF3F99CC4A37C24F242A /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B02F0FB3771AAB64B3C172 /* LibraryView.swift */; };
+		6FB5EE32A9A195DF9D79B1F1 /* YourIdo20260513.mxl in Resources */ = {isa = PBXBuildFile; fileRef = 8F1C8C9C69EF741B49C7F3F3 /* YourIdo20260513.mxl */; };
+		71C91317E312E77A6FBD3C38 /* Score.swift in Sources */ = {isa = PBXBuildFile; fileRef = E129C0429A58FB08C14ECDAC /* Score.swift */; };
+		7C11B71D32D5B80268D86EC3 /* ScoreWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB02175F156ADCB5CD57EFA /* ScoreWebView.swift */; };
+		820809D9365B6F4CCD2DB182 /* MusicXMLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92D4A4C09C775AADFD89F61B /* MusicXMLParser.swift */; };
+		828E319E78374B7A70D96FB4 /* FilterBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06DCD12818A5908CBA84116A /* FilterBarView.swift */; };
+		834CFD61A9451B04466F7E03 /* ScoreRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1AAA0D7BA1941D7982FA16B /* ScoreRenderer.swift */; };
+		87F6B13CD022CEFC9C0D6D5E /* AIPianoTrainingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B6E4058F40F1AC6CDA1573C /* AIPianoTrainingApp.swift */; };
+		A3E5DBDEAF21786223D1E42D /* ScoreCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FDEF88BF9020CE9FFAF52B6 /* ScoreCardView.swift */; };
+		B2A5A7FFCBE22445DD367684 /* LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003F44F134EE96BE02DCA3E1 /* LibraryViewModel.swift */; };
+		B5CD48C8CEF437C06A73183B /* MIDIPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CCD0361136B1EDE5B0EFC44 /* MIDIPlayer.swift */; };
+		CD22D060D4C5935649AE02A5 /* ScoreStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5206D884AF297AED744695C6 /* ScoreStoreTests.swift */; };
+		E28DDE8D130F14CF341524F7 /* MIDIPlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612A2080ADDAFDA5F3DF6C6 /* MIDIPlayerTests.swift */; };
+		F78AFFF2B1E278DBD573AFE3 /* ScoreImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7477B8A2994C2511F76A70D1 /* ScoreImporter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1735ECC4E680A2AAEFF8C4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B47601845978953B96353145 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FFBD7836D064F3F41850F30D;
+			remoteInfo = AIPianoTraining;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		003F44F134EE96BE02DCA3E1 /* LibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViewModel.swift; sourceTree = "<group>"; };
+		0122C20F7309D698E405B249 /* AIPianoTrainingTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AIPianoTrainingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		06DCD12818A5908CBA84116A /* FilterBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterBarView.swift; sourceTree = "<group>"; };
+		0C29BC0631FB0096130828C3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0CCD0361136B1EDE5B0EFC44 /* MIDIPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIPlayer.swift; sourceTree = "<group>"; };
+		20112235AFD2550D04552541 /* ScorePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScorePanelView.swift; sourceTree = "<group>"; };
+		295D7984D67F0D00BA5CE3C7 /* ScoreRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreRendererTests.swift; sourceTree = "<group>"; };
+		2FDEF88BF9020CE9FFAF52B6 /* ScoreCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreCardView.swift; sourceTree = "<group>"; };
+		310079243B2E9AA49CE4DBC1 /* ScoreStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreStore.swift; sourceTree = "<group>"; };
+		3B6E4058F40F1AC6CDA1573C /* AIPianoTrainingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIPianoTrainingApp.swift; sourceTree = "<group>"; };
+		5206D884AF297AED744695C6 /* ScoreStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreStoreTests.swift; sourceTree = "<group>"; };
+		59931F39AB5E3A779F90917C /* AIPianoTraining.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIPianoTraining.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		59EDE648A2BDDC7D2FC83960 /* ScoreImporterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreImporterTests.swift; sourceTree = "<group>"; };
+		7477B8A2994C2511F76A70D1 /* ScoreImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreImporter.swift; sourceTree = "<group>"; };
+		7612A2080ADDAFDA5F3DF6C6 /* MIDIPlayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIPlayerTests.swift; sourceTree = "<group>"; };
+		8F1C8C9C69EF741B49C7F3F3 /* YourIdo20260513.mxl */ = {isa = PBXFileReference; path = YourIdo20260513.mxl; sourceTree = "<group>"; };
+		92D4A4C09C775AADFD89F61B /* MusicXMLParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicXMLParser.swift; sourceTree = "<group>"; };
+		9578FE3FDA0BC7BAAE5340AE /* YourIdo20260511.musicxml */ = {isa = PBXFileReference; path = YourIdo20260511.musicxml; sourceTree = "<group>"; };
+		B1AAA0D7BA1941D7982FA16B /* ScoreRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreRenderer.swift; sourceTree = "<group>"; };
+		B6FE61F6646AED6875DAB2EB /* YourIdo20260513.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = YourIdo20260513.xml; sourceTree = "<group>"; };
+		C1D55B241B9F20865D737230 /* MusicXMLParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicXMLParserTests.swift; sourceTree = "<group>"; };
+		C633EAFC189F0AEBF1010C53 /* LibraryViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViewModelTests.swift; sourceTree = "<group>"; };
+		CF3F70478CCCF195D6CBAC2D /* c_major_scale.musicxml */ = {isa = PBXFileReference; path = c_major_scale.musicxml; sourceTree = "<group>"; };
+		E129C0429A58FB08C14ECDAC /* Score.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Score.swift; sourceTree = "<group>"; };
+		F5B02F0FB3771AAB64B3C172 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		FA64F37FF9F1F91568D6C638 /* opensheetmusicdisplay.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = opensheetmusicdisplay.min.js; sourceTree = "<group>"; };
+		FAB02175F156ADCB5CD57EFA /* ScoreWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreWebView.swift; sourceTree = "<group>"; };
+		FC95E68AC274A02AF53794D2 /* YourIdo20260518.mid */ = {isa = PBXFileReference; lastKnownFileType = audio.midi; path = YourIdo20260518.mid; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		12F7857DF88A350D08BA6957 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0C29BC0631FB0096130828C3 /* ContentView.swift */,
+				2FAFC7EB0FC3A8A298D48A8F /* Library */,
+				2EC1A35379EE2B4471EEE743 /* Score */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		21F10AF83083A772211E17AE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3B6E4058F40F1AC6CDA1573C /* AIPianoTrainingApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2E7A07BF090B1F8D072F7D88 = {
+			isa = PBXGroup;
+			children = (
+				9F2091D9BAA410B98E84D316 /* AIPianoTraining */,
+				DE1D27F7066C58A75573C392 /* AIPianoTrainingTests */,
+				9F32B0F14CCE92E451280189 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2EC1A35379EE2B4471EEE743 /* Score */ = {
+			isa = PBXGroup;
+			children = (
+				20112235AFD2550D04552541 /* ScorePanelView.swift */,
+				FAB02175F156ADCB5CD57EFA /* ScoreWebView.swift */,
+			);
+			path = Score;
+			sourceTree = "<group>";
+		};
+		2FAFC7EB0FC3A8A298D48A8F /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				06DCD12818A5908CBA84116A /* FilterBarView.swift */,
+				F5B02F0FB3771AAB64B3C172 /* LibraryView.swift */,
+				2FDEF88BF9020CE9FFAF52B6 /* ScoreCardView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		575AC43DA65D01A329ECDCF5 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				003F44F134EE96BE02DCA3E1 /* LibraryViewModel.swift */,
+				92D4A4C09C775AADFD89F61B /* MusicXMLParser.swift */,
+				E129C0429A58FB08C14ECDAC /* Score.swift */,
+				7477B8A2994C2511F76A70D1 /* ScoreImporter.swift */,
+				310079243B2E9AA49CE4DBC1 /* ScoreStore.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		74E1BE5327AA7DF458C0B071 /* Unit */ = {
+			isa = PBXGroup;
+			children = (
+				C633EAFC189F0AEBF1010C53 /* LibraryViewModelTests.swift */,
+				7612A2080ADDAFDA5F3DF6C6 /* MIDIPlayerTests.swift */,
+				C1D55B241B9F20865D737230 /* MusicXMLParserTests.swift */,
+				59EDE648A2BDDC7D2FC83960 /* ScoreImporterTests.swift */,
+				295D7984D67F0D00BA5CE3C7 /* ScoreRendererTests.swift */,
+				5206D884AF297AED744695C6 /* ScoreStoreTests.swift */,
+			);
+			path = Unit;
+			sourceTree = "<group>";
+		};
+		8DEA992722C1FE108EC896A1 /* Web */ = {
+			isa = PBXGroup;
+			children = (
+				FA64F37FF9F1F91568D6C638 /* opensheetmusicdisplay.min.js */,
+			);
+			path = Web;
+			sourceTree = "<group>";
+		};
+		9F2091D9BAA410B98E84D316 /* AIPianoTraining */ = {
+			isa = PBXGroup;
+			children = (
+				21F10AF83083A772211E17AE /* App */,
+				575AC43DA65D01A329ECDCF5 /* Library */,
+				C2A274B3F477FDE73F92CDE6 /* MIDI */,
+				E801FF4666B1F61AFBBCC3CC /* Resources */,
+				C6E282F2C0E511F4E884C536 /* Score */,
+				12F7857DF88A350D08BA6957 /* Views */,
+			);
+			path = AIPianoTraining;
+			sourceTree = "<group>";
+		};
+		9F32B0F14CCE92E451280189 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				59931F39AB5E3A779F90917C /* AIPianoTraining.app */,
+				0122C20F7309D698E405B249 /* AIPianoTrainingTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B585E77FFA85B9D6E9544DA8 /* Scores */ = {
+			isa = PBXGroup;
+			children = (
+				CF3F70478CCCF195D6CBAC2D /* c_major_scale.musicxml */,
+				9578FE3FDA0BC7BAAE5340AE /* YourIdo20260511.musicxml */,
+				8F1C8C9C69EF741B49C7F3F3 /* YourIdo20260513.mxl */,
+				B6FE61F6646AED6875DAB2EB /* YourIdo20260513.xml */,
+				FC95E68AC274A02AF53794D2 /* YourIdo20260518.mid */,
+			);
+			path = Scores;
+			sourceTree = "<group>";
+		};
+		C2A274B3F477FDE73F92CDE6 /* MIDI */ = {
+			isa = PBXGroup;
+			children = (
+				0CCD0361136B1EDE5B0EFC44 /* MIDIPlayer.swift */,
+			);
+			path = MIDI;
+			sourceTree = "<group>";
+		};
+		C6E282F2C0E511F4E884C536 /* Score */ = {
+			isa = PBXGroup;
+			children = (
+				B1AAA0D7BA1941D7982FA16B /* ScoreRenderer.swift */,
+			);
+			path = Score;
+			sourceTree = "<group>";
+		};
+		DE1D27F7066C58A75573C392 /* AIPianoTrainingTests */ = {
+			isa = PBXGroup;
+			children = (
+				74E1BE5327AA7DF458C0B071 /* Unit */,
+			);
+			path = AIPianoTrainingTests;
+			sourceTree = "<group>";
+		};
+		E801FF4666B1F61AFBBCC3CC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B585E77FFA85B9D6E9544DA8 /* Scores */,
+				8DEA992722C1FE108EC896A1 /* Web */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D213FA1024B19B57500EA903 /* AIPianoTrainingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA133C9A0D42F4D3F5BDF2F3 /* Build configuration list for PBXNativeTarget "AIPianoTrainingTests" */;
+			buildPhases = (
+				AC3780437EABB0992436B21A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				055E11BE8AACE01D73287454 /* PBXTargetDependency */,
+			);
+			name = AIPianoTrainingTests;
+			packageProductDependencies = (
+			);
+			productName = AIPianoTrainingTests;
+			productReference = 0122C20F7309D698E405B249 /* AIPianoTrainingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FFBD7836D064F3F41850F30D /* AIPianoTraining */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F674BF63A5C17F1EA8D20309 /* Build configuration list for PBXNativeTarget "AIPianoTraining" */;
+			buildPhases = (
+				6478A93FCB21B1F570463321 /* Sources */,
+				0EA6032446AB07BD378FB0B8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIPianoTraining;
+			packageProductDependencies = (
+			);
+			productName = AIPianoTraining;
+			productReference = 59931F39AB5E3A779F90917C /* AIPianoTraining.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B47601845978953B96353145 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 3E3CF3D99E91674DFDD8304E /* Build configuration list for PBXProject "AIPianoTraining" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2E7A07BF090B1F8D072F7D88;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9F32B0F14CCE92E451280189 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FFBD7836D064F3F41850F30D /* AIPianoTraining */,
+				D213FA1024B19B57500EA903 /* AIPianoTrainingTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0EA6032446AB07BD378FB0B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A9CE82E76B5F34BD27F2ADA /* YourIdo20260511.musicxml in Resources */,
+				6FB5EE32A9A195DF9D79B1F1 /* YourIdo20260513.mxl in Resources */,
+				3D26382A18409A53AE7DAAAF /* YourIdo20260513.xml in Resources */,
+				2DD6CC111EDD0C78D5A9A28B /* YourIdo20260518.mid in Resources */,
+				28FF0DE0F8F9D14A57CA464C /* c_major_scale.musicxml in Resources */,
+				5862BD23BEC0421BFA022DC5 /* opensheetmusicdisplay.min.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6478A93FCB21B1F570463321 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87F6B13CD022CEFC9C0D6D5E /* AIPianoTrainingApp.swift in Sources */,
+				0DE3C58FC34EE33208FF75C2 /* ContentView.swift in Sources */,
+				828E319E78374B7A70D96FB4 /* FilterBarView.swift in Sources */,
+				6831FF3F99CC4A37C24F242A /* LibraryView.swift in Sources */,
+				B2A5A7FFCBE22445DD367684 /* LibraryViewModel.swift in Sources */,
+				B5CD48C8CEF437C06A73183B /* MIDIPlayer.swift in Sources */,
+				820809D9365B6F4CCD2DB182 /* MusicXMLParser.swift in Sources */,
+				71C91317E312E77A6FBD3C38 /* Score.swift in Sources */,
+				A3E5DBDEAF21786223D1E42D /* ScoreCardView.swift in Sources */,
+				F78AFFF2B1E278DBD573AFE3 /* ScoreImporter.swift in Sources */,
+				66CB30FC869E7AABDD63D5AF /* ScorePanelView.swift in Sources */,
+				834CFD61A9451B04466F7E03 /* ScoreRenderer.swift in Sources */,
+				233080934642B73A2CC0DE98 /* ScoreStore.swift in Sources */,
+				7C11B71D32D5B80268D86EC3 /* ScoreWebView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC3780437EABB0992436B21A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				486B55A70407CA488DC3EE2E /* LibraryViewModelTests.swift in Sources */,
+				E28DDE8D130F14CF341524F7 /* MIDIPlayerTests.swift in Sources */,
+				001FBC39E9EFB760F004DBC1 /* MusicXMLParserTests.swift in Sources */,
+				067B18E1A65BBABF7C1ED52B /* ScoreImporterTests.swift in Sources */,
+				0798A46B9BFB74BDA500A353 /* ScoreRendererTests.swift in Sources */,
+				CD22D060D4C5935649AE02A5 /* ScoreStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		055E11BE8AACE01D73287454 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FFBD7836D064F3F41850F30D /* AIPianoTraining */;
+			targetProxy = A1735ECC4E680A2AAEFF8C4E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		20920C4101A1386AE36F78F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "用于连接蓝牙 MIDI 设备（电钢琴）";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于实时采集钢琴声音进行音高检测";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.edibeyang.aipianotraining;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		3FA20E1546292A86A44FF6BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		4B7D5F4B3B8EA5B8782BC71D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		8603FF3602A10C72F6E5412A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "用于连接蓝牙 MIDI 设备（电钢琴）";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于实时采集钢琴声音进行音高检测";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.edibeyang.aipianotraining;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		9B4F9E4F9D414F0AA5F32792 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edibeyang.aipianotraining.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIPianoTraining.app/AIPianoTraining";
+			};
+			name = Release;
+		};
+		DAF18D10D5E6547C381FEF9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edibeyang.aipianotraining.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIPianoTraining.app/AIPianoTraining";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E3CF3D99E91674DFDD8304E /* Build configuration list for PBXProject "AIPianoTraining" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FA20E1546292A86A44FF6BC /* Debug */,
+				4B7D5F4B3B8EA5B8782BC71D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA133C9A0D42F4D3F5BDF2F3 /* Build configuration list for PBXNativeTarget "AIPianoTrainingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAF18D10D5E6547C381FEF9C /* Debug */,
+				9B4F9E4F9D414F0AA5F32792 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F674BF63A5C17F1EA8D20309 /* Build configuration list for PBXNativeTarget "AIPianoTraining" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8603FF3602A10C72F6E5412A /* Debug */,
+				20920C4101A1386AE36F78F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B47601845978953B96353145 /* Project object */;
+}
